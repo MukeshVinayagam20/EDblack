@@ -1,0 +1,69 @@
+
+.container {
+  width: 800px;
+  height: 250px;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 40px;
+  box-sizing: border-box;
+  background-color: white;
+}
+.Box {
+  width: 110px;
+  height: 53px;
+  background-color:rgb(252, 189, 74);
+  border: 2px solid rgba(58, 47, 13, 0.938);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.left-box-group {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.middle-group {
+  display: flex;
+  align-items: center;
+}
+
+.right-group-box {
+  position: relative;
+  width: 300px; 
+  height: 250px;
+}
+.right-group-box .Box {
+  position: absolute;
+}
+.rotated-box {
+  top: 22px;
+  left: 20px;
+  transform: rotate(-14deg);
+  z-index: 3;
+}
+.middle-overlap {
+  top: 70px;
+  left: 80px;
+  z-index: 3;
+}
+.bottom-left-overlap {
+  top: 100px;
+  left: -9px;
+  z-index: 1;
+}
+.top-right-overlap {
+  top: 30px;
+  left: 170px;
+  z-index: 1;
+}
+.bottom-right-overlap {
+  top: 110px;
+  left: 180px;
+  z-index: 3;
+}
